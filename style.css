@@ -1,0 +1,14 @@
+body {
+    background:linear-gradient(to bottom, #7bff82, #008b1e);
+    margin: 0;
+    height: 100vh;
+    color: aliceblue;
+}
+
+h1 {
+    text-align: center;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+img {
+    padding-left: 45%;
+}
